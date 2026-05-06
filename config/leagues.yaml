@@ -1,0 +1,86 @@
+leagues:
+  # ── Top 5 European leagues ────────────────────────────────────────────────
+  - code: EPL
+    name: English Premier League
+    country: England
+    tier: 1
+    sources: [football_data_api, fbref, understat]
+    football_data_id: PL
+    fbref_id: 9
+    fbref_slug: Premier-League
+    understat_code: EPL
+
+  - code: LALIGA
+    name: La Liga
+    country: Spain
+    tier: 1
+    sources: [football_data_api, fbref, understat]
+    football_data_id: PD
+    fbref_id: 12
+    fbref_slug: La-Liga
+    understat_code: La_liga
+
+  - code: SERIEA
+    name: Serie A
+    country: Italy
+    tier: 1
+    sources: [football_data_api, fbref, understat]
+    football_data_id: SA
+    fbref_id: 11
+    fbref_slug: Serie-A
+    understat_code: Serie_A
+
+  - code: BUNDESLIGA
+    name: Bundesliga
+    country: Germany
+    tier: 1
+    sources: [football_data_api, fbref, understat]
+    football_data_id: BL1
+    fbref_id: 20
+    fbref_slug: Bundesliga
+    understat_code: Bundesliga
+
+  - code: LIGUE1
+    name: Ligue 1
+    country: France
+    tier: 1
+    sources: [football_data_api, fbref, understat]
+    football_data_id: FL1
+    fbref_id: 13
+    fbref_slug: Ligue-1
+    understat_code: Ligue_1
+
+  # ── African leagues (SofaScore) ───────────────────────────────────────────
+  # Tournament IDs verified via: GET https://api.sofascore.com/api/v1/unique-tournament/{id}
+  # To find an ID: open the league on sofascore.com, DevTools → Network → filter 'unique-tournament'
+  - code: KPL
+    name: Kenyan Premier League
+    country: Kenya
+    tier: 1
+    sources: [sofascore]
+    football_data_id: null
+    sofascore_tournament_id: 29         # FKF Premier League
+
+  - code: NPFL
+    name: Nigeria Professional Football League
+    country: Nigeria
+    tier: 1
+    sources: [sofascore]
+    football_data_id: null
+    sofascore_tournament_id: 48982
+
+  - code: PSL
+    name: DStv Premiership
+    country: South Africa
+    tier: 1
+    sources: [sofascore]
+    football_data_id: null
+    sofascore_tournament_id: 7593
+
+  - code: EPL_EGY
+    name: Egyptian Premier League
+    country: Egypt
+    tier: 1
+    sources: [sofascore]
+    football_data_id: null
+    sofascore_tournament_id: 44
